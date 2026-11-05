@@ -22,6 +22,16 @@ h1 { margin: 0 0 24px; font-size: clamp(48px, 8vw, 120px); line-height: .9; lett
 .course-content section { margin-bottom: 80px; scroll-margin-top: 24px; }
 .course-content h2 { margin: 0 0 16px; font-size: 28px; }
 .course-content > section > p { max-width: 760px; font-size: 16px; line-height: 1.55; }
+.exhibition-feature { display: grid; grid-template-columns: minmax(280px, 1fr) minmax(240px, .8fr); gap: 40px; align-items: start; padding-top: 16px; border-top: 1px solid #111; }
+.exhibition-poster { display: block; max-width: 580px; }
+.exhibition-poster img { display: block; width: 100%; height: auto; }
+.exhibition-details { position: sticky; top: 24px; }
+.exhibition-details .exhibition-label { margin: 0 0 16px; font-size: 11px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+.exhibition-details h2 { max-width: 420px; margin: 0 0 36px; font-size: clamp(36px, 5vw, 68px); line-height: .95; letter-spacing: -.04em; }
+.exhibition-details dl { margin: 0; border-top: 1px solid #111; }
+.exhibition-details dl div { display: grid; grid-template-columns: 110px 1fr; gap: 20px; padding: 12px 0; border-bottom: 1px solid #111; }
+.exhibition-details dt { font-size: 11px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; }
+.exhibition-details dd { margin: 0; font-size: 14px; line-height: 1.45; }
 .presentation-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
 .presentation-grid article { border-top: 1px solid #111; padding-top: 14px; }
 .presentation-grid h3 { margin: 0 0 18px; font-size: 20px; }
@@ -50,6 +60,7 @@ h1 { margin: 0 0 24px; font-size: clamp(48px, 8vw, 120px); line-height: .9; lett
 @media (max-width: 900px) {
   .course-layout, .reading-layout { grid-template-columns: 1fr; }
   .course-nav { position: static; }
+  .exhibition-details { position: static; }
   .schedule-row { grid-template-columns: 70px 1fr; }
   .schedule-row > div:nth-child(3), .schedule-row > div:nth-child(4) { grid-column: 2; }
 }
@@ -59,4 +70,7 @@ h1 { margin: 0 0 24px; font-size: clamp(48px, 8vw, 120px); line-height: .9; lett
   .schedule-row { grid-template-columns: 1fr; gap: 14px; }
   .schedule-row > div:nth-child(3), .schedule-row > div:nth-child(4) { grid-column: 1; }
   .presentation-grid { grid-template-columns: 1fr; }
+  .exhibition-feature { grid-template-columns: 1fr; gap: 28px; }
+  .exhibition-poster { max-width: none; }
+  .exhibition-details h2 { margin-bottom: 28px; }
 }
