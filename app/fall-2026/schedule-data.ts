@@ -178,7 +178,7 @@ export const schedule: ScheduleRow[] = [
     week: "13", date: "12/7", theme: "Reflection and career development",
     question: "",
     activity: [
-      "Final Presentation (small-group activity): Present your final project to your small group.",
+      "Final Reflection (small-group activity): Share your reflections on your final project with your small group.",
       "Discussion",
     ],
     due: "No readings due this day. Update artist website/bio. Submit to an open call.",
