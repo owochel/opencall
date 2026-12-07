@@ -179,7 +179,7 @@ export const schedule: ScheduleRow[] = [
     question: "",
     activity: [
       "Final Reflection (small-group activity): Share your reflections on your final project with your small group.",
-      "Discussion",
+      "Discuss why exhibition documentation matters and review the documentation for Would You Like the Usual? together.",
     ],
     due: "No readings due this day. Update artist website/bio. Submit to an open call.",
   },
