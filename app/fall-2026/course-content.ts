@@ -51,3 +51,7 @@ export const presentations = [
     ],
   },
 ];
+export const showPhotos = Array.from({ length: 11 }, (_, index) => ({
+  src: `/images/show-documentation/photo-${index + 1}.webp`,
+  alt: `Would You Like the Usual? exhibition documentation, photo ${index + 1}`,
+}));

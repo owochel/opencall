@@ -1,5 +1,5 @@
 import { schedule } from "./schedule-data";
-import { course, courseDescription, originalCourseDeveloper, presentations } from "./course-content";
+import { course, courseDescription, originalCourseDeveloper, presentations, showPhotos } from "./course-content";
 
 export default function Fall2026() {
   return <main className="site-shell">
@@ -15,6 +15,16 @@ export default function Fall2026() {
         <section id="fall-2026-exhibition" className="exhibition-feature">
           <a className="exhibition-poster" href="/images/fall-2026-show-poster.png" aria-label="Open the Fall 2026 exhibition poster at full size"><img src="/images/fall-2026-show-poster.png" alt="Poster for Would You Like the Usual?, a collaborative group show at Clive Davis Gallery" width="3375" height="4219" /></a>
           <div className="exhibition-details"><p className="exhibition-label">Fall 2026 Exhibition</p><h2>Would You Like the Usual?</h2><dl><div><dt>On view</dt><dd>November 17–December 14, 2026</dd></div><div><dt>Opening reception</dt><dd>Friday, November 20<br />4–6 PM</dd></div><div><dt>Location</dt><dd>Clive Davis Gallery<br />370 Jay St., Brooklyn, NY 11201</dd></div></dl></div>
+        </section>
+        <section id="show-documentation">
+          <h2>Show Documentation</h2>
+          <div className="show-gallery">
+            {showPhotos.map(({ src, alt }) => (
+              <a key={src} href={src}>
+                <img src={src} alt={alt} loading="lazy" decoding="async" />
+              </a>
+            ))}
+          </div>
         </section>
         <section id="presentations"><h2>Presentations</h2><div className="presentation-grid">{presentations.map(presentation => <article key={presentation.title}><h3>{presentation.title}</h3><p><strong>{presentation.timing}</strong></p>{presentation.paragraphs.map(paragraph => <p key={paragraph}>{paragraph}</p>)}{presentation.bullets.length > 0 && <ul>{presentation.bullets.map(item => <li key={item}>{item}</li>)}</ul>}</article>)}</div></section>
         <section id="course-schedule"><h2>Course Schedule</h2><p>{course.scheduleSummary}</p>
