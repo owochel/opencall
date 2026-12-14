@@ -1,5 +1,5 @@
 import { schedule } from "./schedule-data";
-import { course, courseDescription, originalCourseDeveloper, presentations, showPhotos } from "./course-content";
+import { course, courseDescription, originalCourseDeveloper, presentations, showPhotoCredit, showPhotos } from "./course-content";
 
 export default function Fall2026() {
   return <main className="site-shell">
@@ -29,6 +29,7 @@ export default function Fall2026() {
               </a>
             ))}
           </div>
+          <p>{showPhotoCredit}</p>
         </section>
       </div>
     </div>
