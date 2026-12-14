@@ -52,7 +52,7 @@ export const presentations = [
   },
 ];
 export const showPhotoCredit = "Photography by Jayda Wang, Audrey Oh, and Jisoo Kim.";
-const showPhotoNumbers = [1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14];
+const showPhotoNumbers = [1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15, 16];
 export const showPhotos = showPhotoNumbers.map((number) => ({
   src: `/images/show-documentation/photo-${number}.webp`,
   alt: `Would You Like the Usual? exhibition documentation, photo ${number}`,
